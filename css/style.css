@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #020617);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.container {
+    background: #1e293b;
+    width: 520px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+.input-group button {
+    padding: 8px 14px;
+    background: #6366f1;
+    border: none;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.controls select,
+.controls button {
+    padding: 6px 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+.controls button {
+    background: #ef4444;
+    color: #fff;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #334155;
+}
+
+th,
+td {
+    padding: 8px;
+    text-align: center;
+}
+
+tbody tr {
+    border-bottom: 1px solid #334155;
+}
+
+.status.completed {
+    color: #22c55e;
+}
+
+.status.pending {
+    color: #facc15;
+}
+
+.action-btn {
+    cursor: pointer;
+    padding: 4px 8px;
+    margin: 0 2px;
+    border-radius: 4px;
+    border: none;
+}
+
+.done {
+    background: #22c55e;
+    color: #000;
+}
+
+.delete {
+    background: #ef4444;
+    color: #fff;
+}
+
+.empty {
+    text-align: center;
+    opacity: 0.6;
+}
